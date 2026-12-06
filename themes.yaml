@@ -372,3 +372,8 @@
     - path: themes/icons/Wasiabbas4pk/Minecraft Shulker(Black).zip
       name: Minecraft Shulker (Black)
       originalAuthor: dalps/minecraft11
+- author: JRAltd_Inc
+  link: https://github.com/JRAltd
+  themes:
+    - path: themes/icons/JRAltd/Neon Tech.zip
+      name: Neon Tech
